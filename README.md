@@ -18,6 +18,5 @@ I bridge the gap between intelligent machine learning models and intuitive, high
 - Building responsive, accessible, and fast user interfaces.
 
 ### 📫 Connect with me
-- **LinkedIn:** [Your LinkedIn URL Here]
-- **Portfolio:** [Your Portfolio Website URL Here]
-- **Email:** [Your Email Address Here]
+- **LinkedIn:** [www.linkedin.com/in/praveen-v2]
+- **Email:** [praveenps2219@gmail.com]
