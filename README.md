@@ -1,22 +1,15 @@
 ## Hi there 👋
 
- I'm a Full-Stack & AI/ML Engineer! 👋
+I'm Praveen, an MCA student in Bengaluru building my foundations in **Python**, **Git**, and **problem-solving**.
 
-I bridge the gap between intelligent machine learning models and intuitive, high-performance web applications. I specialize in building full-stack applications with robust Python backends, modern React frontends, and integrated AI capabilities.
+### 🌱 What I'm Learning Right Now
+- Writing clean Python scripts and practicing basic logic
+- Using Git and GitHub to track and share my projects
+- Learning core programming fundamentals step by step
 
-### 🛠️ Tech Stack & Tools
+### 📁 Featured Project
+- **Password Security Checker** — A beginner Python CLI tool that checks password length and catches common weak passwords.
 
-- **Languages:** Python, JavaScript (ES6+), HTML5, CSS3
-- **Frontend:** React.js, Next.js, Tailwind CSS, Redux
-- **Backend & APIs:** FastAPI, Flask, Node.js, Express
-- **AI / ML / Data:** PyTorch/TensorFlow, Scikit-Learn, Pandas, NumPy, OpenAI API, LangChain
-- **Databases & DevOps:** PostgreSQL, MongoDB, Git, Docker, AWS
-
-### 🚀 What I'm Focused On
-- Developing intelligent agentic workflows and multi-agent systems.
-- Optimizing LLM prompt engineering and fine-tuning lightweight models.
-- Building responsive, accessible, and fast user interfaces.
-
-### 📫 Connect with me
-- **LinkedIn:** [www.linkedin.com/in/praveen-v2]
-- **Email:** [praveenps2219@gmail.com]
+### 📫 Connect with Me
+- **LinkedIn:** https://www.linkedin.com/in/praveen-v2
+- **Email:** praveenps2219@gmail.com
